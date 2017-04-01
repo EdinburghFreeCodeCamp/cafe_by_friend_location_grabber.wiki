@@ -5,6 +5,8 @@ When you and a friend live in different neighborhoods or you want to meet people
 Use this web app! Setup a 'group' to get a shareable link for your friends. We will ask them for anonymous location data. Check the website once some results are in for a list of suitable cafes.
 
 # The nitty - gritty
+| thing  | answer |
+| --- | --- |
 | language  | python |
 | framework | django 1.8 |
 | database  | ? mysql ? It should be remote as other wise we'll lose all the data when we re-deploy! |
